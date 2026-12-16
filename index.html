@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Naix Studio Paint: app de dibujo gratuita y open source para tableta gráfica. Capas, animación por fotogramas y una interfaz limpia. Alternativa libre a Clip Studio Paint.">
+  <title>Naix Studio Paint — Dibujo simple, potente y libre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg?v=nyx2" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png?v=nyx2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=nyx2">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#inicio" aria-label="Naix Studio Paint inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/Nyx.png" alt="" class="brand-logo" width="34" height="34">
+        </span>
+        <span class="brand-name">Naix Studio <span class="brand-accent">Paint</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#caracteristicas">Características</a></li>
+          <li><a href="#filosofia">Filosofía</a></li>
+          <li><a href="#vista-previa">Vista previa</a></li>
+          <li><a href="#animacion">Animación</a></li>
+          <li><a href="#opensource">Open Source</a></li>
+          <li><a href="#requisitos">Requisitos</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-primary btn-small" href="#descargar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 19h14"/></svg>
+            Descargar
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="grid-dots"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Gratuito y de código abierto
+          </p>
+          <h1 class="hero-title">
+            Dibujo simple,
+            <span class="text-gradient">potente y libre.</span>
+          </h1>
+          <p class="hero-lead">
+            <strong>Naix Studio Paint</strong> es una app de dibujo para tableta gráfica, pensada para crear sin distracciones. 
+            Una alternativa gratuita y open source a Clip Studio Paint, con una interfaz más limpia y ligera que Krita.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#descargar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 19h14"/></svg>
+              Descargar gratis
+            </a>
+            <a class="btn btn-secondary" data-link="repo" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.454-1.184-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.345 1.909-1.327 2.747-1.052 2.747-1.052.546 1.413.203 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.809-4.566 5.063.359.317.678.943.678 1.901 0 1.372-.012 2.478-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+              Ver en GitHub
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>100% gratis</span>
+            </div>
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Código abierto</span>
+            </div>
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Hecho para tableta gráfica</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="app-window">
+            <div class="app-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="window-title">Naix Studio Paint</div>
+              <div class="window-bar-spacer" aria-hidden="true"></div>
+            </div>
+            <div class="app-window-body app-window-body-single">
+              <img
+                src="assets/captures/interfaz-principal.png"
+                alt="Captura real de Naix Studio Paint mostrando la interfaz, el lienzo y las capas"
+                class="hero-screenshot"
+                width="1279"
+                height="720"
+                fetchpriority="high"
+                decoding="async">
+            </div>
+          </div>
+          <p class="visual-caption">Captura real de la interfaz de Naix Studio Paint.</p>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#caracteristicas" aria-label="Ir a características">
+        <span>Descubre más</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="caracteristicas">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Características</p>
+          <h2 class="section-title">Todo lo que necesitas.<br>Nada que te sobre.</h2>
+          <p class="section-lead">
+            Naix Studio Paint se enfoca en lo esencial para que puedas dibujar con comodidad, 
+            sin menús interminables ni funciones que nunca usas.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Herramientas de dibujo completas</h3>
+            <p class="feature-text">Pincel, borrador, relleno, degradado, pluma, tampón de clonar, difuminado, licuado y más. Lo que necesitas para bocetar y pintar con naturalidad.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-mint">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="m6 10.5-4 2.5 10 5 10-5-4-2.5"/><path d="m6 15-4 2.5 10 5 10-5-4-2.5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Capas y modos de mezcla</h3>
+            <p class="feature-text">Trabaja con capas, carpetas, opacidad, bloqueo, visibilidad y modos de mezcla. Organiza tu ilustración sin perder claridad.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-lavender">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Selección y transformación</h3>
+            <p class="feature-text">Selecciona con rectángulo, lazo o varita mágica, mueve elementos y ajusta tu composición con herramientas pensadas para el flujo de dibujo.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-peach">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="8"/><path d="M12 8v8"/><path d="M8 12h8"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Guías y asistencia de trazo</h3>
+            <p class="feature-text">Guías de perspectiva y simetría, estabilizador de trazo y opciones de pincel para ayudarte a mantener control sin complicar la interfaz.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="14" rx="2"/><path d="m9 9 3 3 3-3"/><path d="M12 12V7"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Animación por fotogramas</h3>
+            <p class="feature-text">Línea de tiempo, reproducción, papel cebolla y control de FPS/exposición. Da movimiento a tus ideas sin salir del programa.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-mint">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Formatos y exportación</h3>
+            <p class="feature-text">Formato nativo <code>.nsp</code>, apertura experimental de <code>.kra</code>, <code>.clip</code> y <code>.gif</code>, y exportación de animación a GIF, secuencia PNG o MP4.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / Comparison -->
+    <section class="section section-soft" id="filosofia">
+      <div class="container philosophy-layout">
+        <div class="philosophy-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>La filosofía</p>
+          <h2 class="section-title">Una alternativa que se siente ligera.</h2>
+          <p class="section-lead">
+            Existen herramientas increíbles, pero a veces lo que necesitas es un programa que simplemente te deje dibujar.
+            Naix Studio Paint nace para ocupar ese espacio: potente donde importa, simple donde suma.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <div>
+                <strong>La libertad de lo open source</strong>
+                <p>Gratis para siempre, sin licencias ni suscripciones. Y con la transparencia de un proyecto abierto.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <div>
+                <strong>Una interfaz que no abruma</strong>
+                <p>Inspirada en lo mejor de las herramientas profesionales, pero con una experiencia más limpia y fácil de entender.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <div>
+                <strong>Hecho para crear, no para configurar</strong>
+                <p>Abre el programa, toma un pincel y empieza. Naix Studio Paint está pensado para fluir contigo, con soporte para tableta gráfica.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="philosophy-visual">
+          <div class="comparison-card">
+            <div class="comparison-header">
+              <span class="comparison-badge">Lo que buscamos</span>
+              <h3>El equilibrio justo</h3>
+              <p>Entre potencia, simplicidad y libertad.</p>
+            </div>
+            <div class="comparison-rows">
+              <div class="comparison-row">
+                <div class="comparison-row-top">
+                  <span class="comparison-label">Simplicidad</span>
+                  <span class="comparison-value">Alta</span>
+                </div>
+                <div class="comparison-bar"><span class="comparison-fill" style="width: 92%"></span></div>
+              </div>
+              <div class="comparison-row">
+                <div class="comparison-row-top">
+                  <span class="comparison-label">Enfoque en dibujo</span>
+                  <span class="comparison-value">Alta</span>
+                </div>
+                <div class="comparison-bar"><span class="comparison-fill" style="width: 95%"></span></div>
+              </div>
+              <div class="comparison-row">
+                <div class="comparison-row-top">
+                  <span class="comparison-label">Ligereza</span>
+                  <span class="comparison-value">Alta</span>
+                </div>
+                <div class="comparison-bar"><span class="comparison-fill" style="width: 90%"></span></div>
+              </div>
+              <div class="comparison-row">
+                <div class="comparison-row-top">
+                  <span class="comparison-label">Listo para animar</span>
+                  <span class="comparison-value">Incluido</span>
+                </div>
+                <div class="comparison-bar"><span class="comparison-fill" style="width: 82%"></span></div>
+              </div>
+              <div class="comparison-row">
+                <div class="comparison-row-top">
+                  <span class="comparison-label">Libertad (open source)</span>
+                  <span class="comparison-value">Total</span>
+                </div>
+                <div class="comparison-bar"><span class="comparison-fill fill-mint" style="width: 100%"></span></div>
+              </div>
+            </div>
+            <div class="comparison-note">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              <p>Una experiencia pensada para artistas que quieren herramientas claras sin renunciar a lo esencial.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preview / Workflow -->
+    <section class="section" id="vista-previa">
+      <div class="container animation-layout">
+        <div class="animation-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Vista previa</p>
+          <h2 class="section-title">Un espacio pensado para tu flujo.</h2>
+          <p class="section-lead">
+            Desde el boceto hasta el color final, Naix Studio Paint te da un entorno cómodo
+            para concentrarte en cada etapa de tu ilustración, con una interfaz clara y herramientas a mano.
+          </p>
+          <ul class="animation-points">
+            <li><strong>Boceta con libertad:</strong> traza con pincel, pluma o borrador y apóyate en estabilización y guías cuando lo necesites.</li>
+            <li><strong>Organiza por capas:</strong> separa línea, color y detalles con capas, carpetas y modos de mezcla.</li>
+            <li><strong>Trabaja con claridad:</strong> lienzo, herramientas y paneles visibles sin sobrecargar la interfaz.</li>
+            <li><strong>Anima y exporta:</strong> usa la línea de tiempo y el papel cebolla, y exporta tu resultado en GIF, PNG o MP4.</li>
+          </ul>
+          <div class="preview-kicker">
+            <span class="preview-kicker-line" aria-hidden="true"></span>
+            <span>Captura real de la interfaz en Linux</span>
+          </div>
+        </div>
+
+        <div class="animation-visual">
+          <div class="workflow-card">
+            <div class="workflow-card-label">
+              <span class="workflow-card-label-dot" aria-hidden="true"></span>
+              Interfaz de Naix Studio Paint
+            </div>
+            <div class="workflow-canvas">
+              <img
+                src="assets/captures/interfaz-principal.png"
+                alt="Captura real de Naix Studio Paint mostrando el lienzo, herramientas y panel de capas"
+                class="preview-media"
+                loading="lazy"
+                width="1279"
+                height="720">
+            </div>
+            <div class="workflow-footer">
+              <div class="workflow-footer-left">
+                <span class="workflow-file-name">Interfaz principal</span>
+                <span class="workflow-file-meta">Lienzo, herramientas y capas en una sola vista</span>
+              </div>
+              <div class="workflow-zoom">
+                <span>Captura real</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animation -->
+    <section class="section section-soft" id="animacion">
+      <div class="container animation-layout">
+        <div class="animation-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Animación</p>
+          <h2 class="section-title">Animación simple, en el mismo lugar.</h2>
+          <p class="section-lead">
+            Crea animaciones cuadro a cuadro sin salir de tu flujo de dibujo. La línea de tiempo de Naix Studio Paint
+            está pensada para ser clara y práctica, ideal para bocetos animados, loops y proyectos pequeños.
+          </p>
+          <ul class="animation-points">
+            <li><strong>Línea de tiempo integrada:</strong> organiza fotogramas y trabaja el movimiento paso a paso.</li>
+            <li><strong>Papel cebolla:</strong> visualiza fotogramas anteriores y siguientes para ajustar mejor cada pose.</li>
+            <li><strong>Previsualización con FPS:</strong> reproduce la secuencia y ajusta la velocidad en tiempo real.</li>
+            <li><strong>Exportación flexible:</strong> guarda el resultado como GIF, secuencia PNG o MP4.</li>
+          </ul>
+          <div class="preview-kicker">
+            <span class="preview-kicker-line" aria-hidden="true"></span>
+            <span>Demostración real del modo de animación</span>
+          </div>
+        </div>
+
+        <div class="animation-visual">
+          <div class="workflow-card">
+            <div class="workflow-card-label">
+              <span class="workflow-card-label-dot" aria-hidden="true"></span>
+              Modo de animación en acción
+            </div>
+            <div class="workflow-canvas">
+              <video class="preview-media" autoplay muted loop playsinline preload="metadata" width="1278" height="692">
+                <source src="assets/captures/modo-animacion.webm" type="video/webm">
+                Tu navegador no soporta video WebM.
+              </video>
+            </div>
+            <div class="workflow-footer">
+              <div class="workflow-footer-left">
+                <span class="workflow-file-name">Modo de animación</span>
+                <span class="workflow-file-meta">Línea de tiempo, fotogramas y previsualización en tiempo real</span>
+              </div>
+              <div class="workflow-zoom">
+                <span>Demo real</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source / Community -->
+    <section class="section section-soft" id="opensource">
+      <div class="container opensource-layout">
+        <div class="opensource-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Open Source</p>
+          <h2 class="section-title">Un proyecto abierto, hecho para la comunidad.</h2>
+          <p class="section-lead">
+            Naix Studio Paint es software libre. Su código es público para que cualquiera pueda aprender, 
+            auditar, mejorar y compartir. Creemos que las herramientas creativas deben ser accesibles para todos.
+          </p>
+          <div class="opensource-actions">
+            <a class="btn btn-primary" data-link="repo" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.014-1.737-2.782.62-3.369-1.37-3.369-1.37-.454-1.184-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.565 2.341 1.113 2.91.851.091-.662.35-1.113.636-1.369-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.029-2.754-.103-.26-.446-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.345 1.909-1.327 2.747-1.052 2.747-1.052.546 1.413.203 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.809-4.566 5.063.359.317.678.943.678 1.901 0 1.372-.012 2.478-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2Z"/></svg>
+              Ver repositorio
+            </a>
+            <a class="btn btn-outline-light" data-link="contribute" href="https://github.com/" target="_blank" rel="noopener noreferrer">Contribuir al proyecto</a>
+          </div>
+        </div>
+
+        <div class="opensource-points">
+          <div class="oss-point">
+            <div class="oss-point-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.7"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Transparente</h3>
+              <p>El código está a la vista. Sin sorpresas, sin cajas negras.</p>
+            </div>
+          </div>
+          <div class="oss-point">
+            <div class="oss-point-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Comunitario</h3>
+              <p>Crecido con ideas, reportes y aportes de quienes lo usan.</p>
+            </div>
+          </div>
+          <div class="oss-point">
+            <div class="oss-point-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z"/><path d="m7 10 3 3 7-7"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Gratis de verdad</h3>
+              <p>Sin versiones "Pro", sin anuncios y sin costos ocultos.</p>
+            </div>
+          </div>
+          <div class="oss-point">
+            <div class="oss-point-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2v4"/><path d="m6.3 6.3 2.8 2.8"/><path d="M2 12h4"/><path d="m6.3 17.7 2.8-2.8"/><path d="M12 22v-4"/><path d="m17.7 17.7-2.8-2.8"/><path d="M22 12h-4"/><path d="m17.7 6.3-2.8 2.8"/>
+              </svg>
+            </div>
+            <div>
+              <h3>En evolución</h3>
+              <p>Un proyecto vivo que mejora con cada versión y cada aporte.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Requirements -->
+    <section class="section" id="requisitos">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Requisitos</p>
+          <h2 class="section-title">Ligero por diseño, claro en lo que necesita.</h2>
+          <p class="section-lead">
+            Naix Studio Paint busca funcionar bien en equipos modestos. Estos son los requisitos estimados por compilación/plataforma,
+            pensando especialmente en proyectos pequeños y medianos.
+          </p>
+        </div>
+
+        <div class="requirements-grid">
+          <article class="req-card">
+            <div class="req-card-head">
+              <span class="req-badge">Mínimos</span>
+              <h3 class="req-card-title">Para empezar a dibujar</h3>
+              <p class="req-card-sub">Configuración básica para ejecutar el programa y trabajar en proyectos ligeros.</p>
+            </div>
+
+            <div class="req-block">
+              <div class="req-platform">
+                <span class="req-platform-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449 9.75 2.1v9.451H0V3.449zm10.949-1.95L24 0v11.4H10.949V1.499zM0 12.6h9.75v9.451L0 20.699V12.6zm10.949 0H24V24l-13.051-1.801V12.6z"/></svg>
+                </span>
+                <h4>Compilación de Windows</h4>
+              </div>
+              <ul class="req-list">
+                <li><span class="req-label">Sistema operativo</span><span class="req-value">Windows 8 x64</span></li>
+                <li><span class="req-label">CPU</span><span class="req-value">VIA Nano 1.6 GHz (1 núcleo)</span></li>
+                <li><span class="req-label">RAM</span><span class="req-value">2 GB</span></li>
+                <li><span class="req-label">GPU</span><span class="req-value">Integrada</span></li>
+              </ul>
+              <p class="req-note"><strong>Nota:</strong> pensado para proyectos pequeños. A mayor cantidad de capas, mayor uso de recursos.</p>
+            </div>
+
+            <div class="req-block">
+              <div class="req-platform">
+                <span class="req-platform-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 0 0-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 0 0-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139z"/></svg>
+                </span>
+                <h4>Compilación de Linux</h4>
+              </div>
+              <ul class="req-list">
+                <li><span class="req-label">Sistema operativo</span><span class="req-value">Debian 13 (Trixie)</span></li>
+                <li><span class="req-label">CPU</span><span class="req-value">VIA Nano 1.6 GHz (1 núcleo)</span></li>
+                <li><span class="req-label">RAM</span><span class="req-value">2 GB</span></li>
+                <li><span class="req-label">GPU</span><span class="req-value">Integrada</span></li>
+              </ul>
+              <p class="req-note"><strong>Nota:</strong> mismos requisitos base que en Windows. En equipos con driver OpenChrome para VIA Nano (sin aceleración por hardware) pueden presentarse pequeños bajones de rendimiento.</p>
+            </div>
+          </article>
+
+          <article class="req-card req-card-rec">
+            <div class="req-card-head">
+              <span class="req-badge req-badge-rec">Recomendados</span>
+              <h3 class="req-card-title">Para una experiencia más cómoda</h3>
+              <p class="req-card-sub">Ideal para trabajar con mayor fluidez en ilustraciones y animaciones de tamaño moderado.</p>
+            </div>
+
+            <div class="req-block">
+              <div class="req-platform">
+                <span class="req-platform-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449 9.75 2.1v9.451H0V3.449zm10.949-1.95L24 0v11.4H10.949V1.499zM0 12.6h9.75v9.451L0 20.699V12.6zm10.949 0H24V24l-13.051-1.801V12.6z"/></svg>
+                </span>
+                <h4>Compilación de Windows</h4>
+              </div>
+              <ul class="req-list">
+                <li><span class="req-label">Sistema operativo</span><span class="req-value">Windows 10 22H2 x64</span></li>
+                <li><span class="req-label">CPU</span><span class="req-value">Intel i5 (1.ª generación)</span></li>
+                <li><span class="req-label">RAM</span><span class="req-value">4 GB</span></li>
+              </ul>
+            </div>
+
+            <div class="req-block">
+              <div class="req-platform">
+                <span class="req-platform-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 0 0-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 0 0-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139z"/></svg>
+                </span>
+                <h4>Compilación de Linux</h4>
+              </div>
+              <ul class="req-list">
+                <li><span class="req-label">Sistema operativo</span><span class="req-value">Debian 13 (Trixie)</span></li>
+                <li><span class="req-label">CPU</span><span class="req-value">Intel i5 (1.ª generación)</span></li>
+                <li><span class="req-label">RAM</span><span class="req-value">4 GB (XFCE o IceWM) / 6 GB (KDE Plasma o GNOME)</span></li>
+                <li><span class="req-label">Gráficos</span><span class="req-value">Driver Mesa (necesario)</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="requirements-footnote">* Los requisitos son orientativos y pueden variar según el tamaño del lienzo, la cantidad de capas y el uso de animación.</p>
+
+        <div class="req-note req-note-render" role="note">
+          <p><strong>Nota sobre el motor gráfico:</strong> se recomienda ampliamente usar el motor <strong>CPU</strong>. El modo <strong>GPU</strong> está en estado experimental y no ofrece ninguna ventaja adicional en la mayoría de casos, por lo que se desaconseja su uso. La opción de GPU está pensada para entornos concretos donde por alguna razón CPU sea lento, o para pruebas.</p>
+        </div>
+
+        <div class="requirements-tested">
+          <p class="requirements-tested-text">
+            Los requisitos se evaluaron en base a las configuraciones que he podido probar de primera mano.
+            Si tienes problemas con tu hardware en específico, siéntete libre de
+            <a data-link="issues" href="https://github.com/" target="_blank" rel="noopener noreferrer">abrir un issue en el repositorio de GitHub</a>.
+          </p>
+          <p class="requirements-tested-label">Configuraciones de hardware probadas</p>
+          <ul class="tested-list">
+            <li><span class="tested-os">Windows 10 x64</span><span class="tested-specs">Intel i3 (3.ª generación), 12 GB de RAM, GPU integrada Intel HD Graphics 4000</span></li>
+            <li><span class="tested-os">Debian 13 (Trixie)</span><span class="tested-specs">Intel i3 (3.ª generación), 12 GB de RAM, GPU integrada Intel HD Graphics 4000, driver Mesa</span></li>
+            <li><span class="tested-os">Windows 7 Ultimate x64 (VxKex)</span><span class="tested-specs">VIA Nano (1 núcleo, 1.6 GHz), 2 GB de RAM, GPU integrada Chrome9. Se usó VxKex para ejecutar programas modernos de Windows; la compatibilidad con una versión vanilla de Windows 7 es desconocida (no probada).</span></li>
+            <li><span class="tested-os">Debian 13 (Trixie)</span><span class="tested-specs">VIA Nano (1 núcleo, 1.6 GHz), 2 GB de RAM en Openbox / 4 GB de RAM en IceWM, GPU integrada Chrome9, driver OpenChrome</span></li>
+            <li><span class="tested-os">Windows 10 x64</span><span class="tested-specs">Intel i5 (1.ª generación), 6 GB de RAM, GPU integrada Intel HD Graphics</span></li>
+            <li><span class="tested-os">Debian 13 (Trixie)</span><span class="tested-specs">Intel i5 (1.ª generación), 6 GB de RAM (KDE Plasma), GPU integrada Intel HD Graphics, driver Mesa</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer / AI notice -->
+    <section class="section disclaimer-section" id="aviso">
+      <div class="container">
+        <div class="disclaimer-card">
+          <div class="disclaimer-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10Z"/>
+              <path d="M12 9v4"/>
+              <path d="M12 16h.01"/>
+            </svg>
+          </div>
+          <div class="disclaimer-content">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Aviso importante</p>
+            <h2 class="disclaimer-title">Desarrollo honesto y con apoyo puntual de IA</h2>
+            <p class="disclaimer-text">
+              Naix Studio Paint <strong>no es una herramienta de generación por IA</strong> ni un clon basado en IA.
+              Si buscas una suite creativa centrada en generar imágenes con inteligencia artificial, este proyecto no va en esa dirección.
+            </p>
+            <p class="disclaimer-text">
+              El programa está desarrollado principalmente en C y C++. La IA se ha utilizado como apoyo puntual
+              —por ejemplo, para consultar documentación de Qt, resolver dudas técnicas concretas o ayudar a depurar bugs
+              muy específicos— especialmente en áreas donde mi experiencia todavía está creciendo.
+            </p>
+            <p class="disclaimer-text">
+              Cuando ese apoyo ha servido para proponer una solución, la reviso a mano, la entiendo, la adapto y la integro con criterio propio.
+              Siempre busco contactar y consultar con profesionales o personas con más experiencia, y recurro a la IA únicamente cuando no están disponibles.
+              Mi objetivo es aprender en el proceso y construir un programa sólido y humano, no depender de la IA para hacer el proyecto por mí.
+            </p>
+            <p class="disclaimer-text">
+              Naix Studio Paint nace como un proyecto de pasatiempo y del deseo de entregar algo competente al público.
+              Siempre se priorizará la calidad y la estabilidad antes que inflar el programa con funciones inestables.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download CTA -->
+    <section class="section download-section" id="descargar">
+      <div class="container">
+        <div class="download-card">
+          <div class="download-copy">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Empieza a crear</p>
+            <h2 class="section-title">Descarga Naix Studio Paint</h2>
+            <p class="section-lead">
+              Gratis, open source y listo para acompañarte en tu próximo dibujo. 
+              Sin complicaciones, sin barreras.
+            </p>
+            <div class="download-actions">
+              <a class="btn btn-primary" data-link="releases" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 19h14"/></svg>
+                Descargar (próximamente)
+              </a>
+              <a class="btn btn-secondary" data-link="releases" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                Ver releases en GitHub
+              </a>
+            </div>
+            <p class="download-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              <span>Proyecto en desarrollo activo. Las descargas se publicarán en GitHub.</span>
+            </p>
+
+            <div class="donation-block">
+              <div class="donation-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/>
+                </svg>
+              </div>
+              <div class="donation-body">
+                <p class="donation-title">Apoya el proyecto <span class="donation-optional">(opcional)</span></p>
+                <p class="donation-text">Gracias por tu interés en Naix Studio Paint. Si te gusta el proyecto y tienes la posibilidad de hacerlo, puedes apoyar su desarrollo con una donación voluntaria por PayPal. ¡Cualquier aporte se agradece mucho!</p>
+                <a class="btn btn-donate" data-link="donate_paypal" href="https://www.paypal.me/" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.93 4.778-4.005 7.201-9.138 7.201h-2.19a.563.563 0 0 0-.556.479l-1.187 7.527h-.506l-.24 1.516a.56.56 0 0 0 .554.647h3.882c.46 0 .85-.334.922-.788.06-.26.76-4.852.816-5.09a.932.932 0 0 1 .923-.788h.58c3.76 0 6.705-1.528 7.565-5.946.36-1.847.174-3.388-.777-4.471z"/>
+                  </svg>
+                  Donar con PayPal
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="download-aside" aria-hidden="true">
+            <div class="download-aside-inner">
+              <div class="download-icon-wrap">
+                <img src="assets/Nyx.png" alt="" class="download-app-icon" width="96" height="96" loading="lazy">
+              </div>
+              <p class="download-app-name">Naix Studio Paint</p>
+              <p class="download-app-version">Versión inicial en camino</p>
+              <div class="download-tags">
+                <span class="download-tag">Gratis</span>
+                <span class="download-tag">Open Source</span>
+                <span class="download-tag">Multiplataforma*</span>
+              </div>
+              <p class="download-aside-note">*Plataformas según disponibilidad del release.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio" aria-label="Naix Studio Paint inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/Nyx.png" alt="" class="brand-logo" width="34" height="34" loading="lazy">
+          </span>
+          <span class="brand-name">Naix Studio <span class="brand-accent">Paint</span></span>
+        </a>
+        <p class="footer-tagline">Dibujo simple, potente y libre.</p>
+        <p class="footer-description">Un programa de dibujo gratuito y open source, pensado para crear sin distracciones.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4 class="footer-heading">Producto</h4>
+          <ul>
+            <li><a href="#caracteristicas">Características</a></li>
+            <li><a href="#filosofia">Filosofía</a></li>
+            <li><a href="#vista-previa">Vista previa</a></li>
+            <li><a href="#animacion">Animación</a></li>
+            <li><a href="#descargar">Descargar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Proyecto</h4>
+          <ul>
+            <li><a data-link="repo" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a data-link="issues" href="https://github.com/" target="_blank" rel="noopener noreferrer">Reportar un problema</a></li>
+            <li><a data-link="contribute" href="https://github.com/" target="_blank" rel="noopener noreferrer">Contribuir</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Comunidad</h4>
+          <ul>
+            <li><a data-link="discussions" href="https://github.com/" target="_blank" rel="noopener noreferrer">Discusiones</a></li>
+            <li><a data-link="news" href="https://github.com/" target="_blank" rel="noopener noreferrer">Novedades</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Naix Studio Paint. Proyecto open source.</p>
+      <p class="footer-note">Hecho con cariño para quienes aman dibujar.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
